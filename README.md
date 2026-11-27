@@ -1,6 +1,6 @@
-# Arzen Dev Lab
+# Arzen Playground
 
-A collection of web development projects, experiments, and interactive applications built by **Mohammad Arsalan Sheikh (Arsalan)**.
+A collection of web development projects, experiments, and interactive applications.
 
 This repository brings together practical projects developed using modern web technologies. It includes standalone frontend applications, React-based projects, and Next.js applications — each focused on implementing specific functionality, improving development skills, and exploring different aspects of web development.
 
@@ -11,7 +11,6 @@ This repository brings together practical projects developed using modern web te
 | Project | Description | Technologies |
 |---|---|---|
 | [Calculator](./Mini-Projects/Calculator) | Neumorphic calculator with arithmetic operations, keyboard support, and automatic system theme detection. | Next.js, React, Tailwind CSS |
-| [Google Clone](./Mini-Projects/Google) | Frontend recreation of the Google homepage with functional search redirection. | HTML, CSS, JavaScript |
 | [Quiz](./Mini-Projects/Quiz) | Interactive quiz application with questions and result screens. | Next.js, React, Tailwind CSS |
 | [SkyPulse](./Mini-Projects/SkyPulse) | Weather application displaying current weather and forecast information. | Next.js, React, Tailwind CSS |
 | [Tic Tac Toe](./Mini-Projects/Tic%20Tac%20Toe) | Interactive Tic Tac Toe game with a game board and score tracking. | Next.js, React, Tailwind CSS |
