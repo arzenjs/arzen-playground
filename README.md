@@ -78,7 +78,7 @@ Check the individual project's `package.json` and README for available scripts a
 ## Repository Structure
 
 ```text
-arzen-dev-lab/
+arzen-playground/
 │
 ├── Mini-Projects/
 │   ├── Calculator/
