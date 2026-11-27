@@ -34,13 +34,13 @@ Technologies used across the repository include:
 Clone the repository:
 
 ```bash
-git clone https://github.com/arzenjs/arzen-dev-lab.git
+git clone https://github.com/arzenjs/arzen-playground.git
 ```
 
 Navigate into the repository:
 
 ```bash
-cd arzen-dev-lab
+cd arzen-playground
 ```
 
 Each project is maintained independently and may have its own dependencies and setup instructions.
@@ -75,18 +75,6 @@ npm run build
 
 Check the individual project's `package.json` and README for available scripts and additional setup requirements.
 
-### Running the Google Clone
-
-The Google Clone is a standalone HTML, CSS, and JavaScript project.
-
-Navigate to its directory and open `index.html` in your browser:
-
-```bash
-cd Mini-Projects/Google
-```
-
-No npm installation is required.
-
 ## Repository Structure
 
 ```text
@@ -104,7 +92,7 @@ arzen-dev-lab/
 
 ## Purpose
 
-Arzen Dev Lab serves as a collection of practical development work — from small interactive applications to more structured frontend projects.
+Arzen Playground serves as a collection of practical development work — from small interactive applications to more structured frontend projects.
 
 Projects may evolve over time as functionality, architecture, accessibility, and implementation are improved.
 
