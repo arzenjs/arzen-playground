@@ -2,10 +2,6 @@
 
 A frontend recreation of the Google homepage, built using HTML, CSS, and vanilla JavaScript. The project recreates the familiar search interface while allowing users to perform searches through Google's actual search results.
 
-## Live Demo
-
-[Open Google Clone](https://google-beta-one.vercel.app/)
-
 ## Tech Stack
 
 - HTML5

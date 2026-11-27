@@ -2,10 +2,6 @@
 
 iTask is a task management application built with Next.js and React. It provides an interface for organizing and managing tasks.
 
-## Live Demo
-
-[Open iTask](https://itask-ruddy.vercel.app/)
-
 ## Tech Stack
 
 - Next.js 14

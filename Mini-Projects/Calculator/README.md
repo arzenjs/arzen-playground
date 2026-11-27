@@ -2,10 +2,6 @@
 
 A modern, neumorphic calculator built with Next.js and React. It provides a clean interface for performing everyday mathematical calculations, with automatic system theme detection.
 
-## Live Demo
-
-[Open Calculator](https://calculator-alpha-one-34.vercel.app/)
-
 ## Tech Stack
 
 - Next.js 15

@@ -2,10 +2,6 @@
 
 An interactive Tic Tac Toe game built with Next.js and React. The application provides a browser-based implementation of the classic two-player game.
 
-## Live Demo
-
-[Play Tic Tac Toe](https://tictactoe-nine-flax.vercel.app/)
-
 ## Tech Stack
 
 - Next.js 14

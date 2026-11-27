@@ -2,10 +2,6 @@
 
 SkyPulse is a weather application built with Next.js and React. It provides a dedicated interface for exploring weather information.
 
-## Live Demo
-
-[Open SkyPulse](https://skypulse-kappa.vercel.app/)
-
 ## Tech Stack
 
 - Next.js 14

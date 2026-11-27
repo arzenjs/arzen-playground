@@ -2,10 +2,6 @@
 
 An interactive quiz application built with Next.js and React. The project provides a user interface for answering quiz questions and viewing results.
 
-## Live Demo
-
-[Open Quiz](https://quiz-nu-pied-96.vercel.app/)
-
 ## Tech Stack
 
 - Next.js 14
