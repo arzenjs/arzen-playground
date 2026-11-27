@@ -94,7 +94,6 @@ arzen-dev-lab/
 │
 ├── Mini-Projects/
 │   ├── Calculator/
-│   ├── Google/
 │   ├── Quiz/
 │   ├── SkyPulse/
 │   ├── Tic Tac Toe/
